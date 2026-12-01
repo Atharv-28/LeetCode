@@ -21,6 +21,7 @@ These are my solved LeetCode Solution in JAVA
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Atharv-28/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Atharv-28/LeetCode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Atharv-28/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Atharv-28/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -86,6 +87,7 @@ These are my solved LeetCode Solution in JAVA
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Atharv-28/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Atharv-28/LeetCode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Atharv-28/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Atharv-28/LeetCode/tree/master/0067-add-binary) |
@@ -129,6 +131,7 @@ These are my solved LeetCode Solution in JAVA
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Atharv-28/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Atharv-28/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Atharv-28/LeetCode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Atharv-28/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -180,4 +183,8 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Atharv-28/LeetCode/tree/master/0175-combine-two-tables) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Atharv-28/LeetCode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
