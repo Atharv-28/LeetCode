@@ -92,6 +92,7 @@ These are my solved LeetCode Solution in JAVA
 | [0058-length-of-last-word](https://github.com/Atharv-28/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Atharv-28/LeetCode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/Atharv-28/LeetCode/tree/master/0344-reverse-string) |
+| [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
@@ -187,4 +188,16 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Atharv-28/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
