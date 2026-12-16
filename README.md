@@ -27,6 +27,7 @@ These are my solved LeetCode Solution in JAVA
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Atharv-28/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/Atharv-28/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Atharv-28/LeetCode/tree/master/0338-counting-bits) |
+| [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 ## Memoization
 |  |
 | ------- |
@@ -95,6 +96,7 @@ These are my solved LeetCode Solution in JAVA
 | [0344-reverse-string](https://github.com/Atharv-28/LeetCode/tree/master/0344-reverse-string) |
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
+| [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
@@ -104,10 +106,12 @@ These are my solved LeetCode Solution in JAVA
 | [0094-binary-tree-inorder-traversal](https://github.com/Atharv-28/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Atharv-28/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Atharv-28/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Atharv-28/LeetCode/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -202,4 +206,8 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
+## Greedy
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
