@@ -94,6 +94,7 @@ These are my solved LeetCode Solution in JAVA
 | [0058-length-of-last-word](https://github.com/Atharv-28/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Atharv-28/LeetCode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/Atharv-28/LeetCode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -145,6 +146,7 @@ These are my solved LeetCode Solution in JAVA
 | [0141-linked-list-cycle](https://github.com/Atharv-28/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Atharv-28/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Atharv-28/LeetCode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Atharv-28/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Atharv-28/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Tree
