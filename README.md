@@ -12,6 +12,7 @@ These are my solved LeetCode Solution in JAVA
 | [0069-sqrtx](https://github.com/Atharv-28/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Atharv-28/LeetCode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Atharv-28/LeetCode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Atharv-28/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Atharv-28/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -67,6 +68,7 @@ These are my solved LeetCode Solution in JAVA
 | [0035-search-insert-position](https://github.com/Atharv-28/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Atharv-28/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Atharv-28/LeetCode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Atharv-28/LeetCode/tree/master/0367-valid-perfect-square) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Atharv-28/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Bit Manipulation
 |  |
