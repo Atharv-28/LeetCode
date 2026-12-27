@@ -19,6 +19,7 @@ These are my solved LeetCode Solution in JAVA
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Atharv-28/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/Atharv-28/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Atharv-28/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Atharv-28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -104,6 +105,7 @@ These are my solved LeetCode Solution in JAVA
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Atharv-28/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Atharv-28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -135,6 +137,7 @@ These are my solved LeetCode Solution in JAVA
 | [0067-add-binary](https://github.com/Atharv-28/LeetCode/tree/master/0067-add-binary) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Atharv-28/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Atharv-28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
