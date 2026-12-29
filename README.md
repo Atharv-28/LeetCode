@@ -62,6 +62,7 @@ These are my solved LeetCode Solution in JAVA
 | [0041-first-missing-positive](https://github.com/Atharv-28/LeetCode/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/Atharv-28/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0268-missing-number](https://github.com/Atharv-28/LeetCode/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Atharv-28/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Search
 |  |
@@ -99,6 +100,7 @@ These are my solved LeetCode Solution in JAVA
 | [0067-add-binary](https://github.com/Atharv-28/LeetCode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/Atharv-28/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -222,4 +224,12 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
