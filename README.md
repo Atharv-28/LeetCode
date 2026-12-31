@@ -104,6 +104,7 @@ These are my solved LeetCode Solution in JAVA
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/Atharv-28/LeetCode/tree/master/0796-rotate-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Atharv-28/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
@@ -212,6 +213,7 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Atharv-28/LeetCode/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/Atharv-28/LeetCode/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
