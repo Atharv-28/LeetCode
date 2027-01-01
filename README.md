@@ -70,6 +70,7 @@ These are my solved LeetCode Solution in JAVA
 | [0035-search-insert-position](https://github.com/Atharv-28/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Atharv-28/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Atharv-28/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Atharv-28/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Atharv-28/LeetCode/tree/master/0367-valid-perfect-square) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Atharv-28/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Bit Manipulation
@@ -234,4 +235,8 @@ These are my solved LeetCode Solution in JAVA
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Atharv-28/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
