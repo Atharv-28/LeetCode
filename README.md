@@ -63,6 +63,7 @@ These are my solved LeetCode Solution in JAVA
 | [0141-linked-list-cycle](https://github.com/Atharv-28/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0268-missing-number](https://github.com/Atharv-28/LeetCode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Atharv-28/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Search
 |  |
@@ -106,6 +107,7 @@ These are my solved LeetCode Solution in JAVA
 | [0504-base-7](https://github.com/Atharv-28/LeetCode/tree/master/0504-base-7) |
 | [0678-valid-parenthesis-string](https://github.com/Atharv-28/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/Atharv-28/LeetCode/tree/master/0796-rotate-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Atharv-28/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Atharv-28/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/Atharv-28/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Atharv-28/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
